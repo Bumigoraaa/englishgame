@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Game Bahasa Inggris 🎮</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎮 Game Bahasa Inggris 🎮</h1>
+    <p id="intro">Siapa namamu, pahlawan bahasa?</p>
+    <input type="text" id="nama" placeholder="Masukkan nama...">
+    <button id="btnMulai">Mulai!</button>
+
+    <div id="game" class="hidden">
+      <h2 id="soal"></h2>
+      <input type="text" id="jawaban" placeholder="Jawabanmu...">
+      <button id="btnSubmit">Submit</button>
+      <p id="feedback"></p>
+      <p id="skor">Skor: 0</p>
+    </div>
+
+    <div id="selesai" class="hidden">
+      <h2>🎉 Permainan selesai!</h2>
+      <p id="hasil"></p>
+      <button id="btnUlang">Main Lagi</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
